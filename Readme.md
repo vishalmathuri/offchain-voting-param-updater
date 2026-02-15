@@ -75,7 +75,7 @@ constructorArgs.js
 ## 🚀 Installation
 
 ```bash
-git clone https://github.com/your-username/your-repo.git
+git clone https://github.com/vishalmathuri/offchain-voting-param-updater
 cd your-repo
 npm install
 ```
